@@ -1,6 +1,6 @@
 # Mohamed Sadek
 
-Web developer and designer studying Computers and Information at Tanta University (graduating 2027), based in Shebin El-Kom, Egypt. I build and run websites end to end: design, front end, deployment, and the support that comes after launch.
+Web developer and designer studying Accounting and Information Systems at Tanta University (BSc, expected 2027), based in Shebin El-Kom, Egypt. I build and run websites end to end: design, front end, deployment, and the support that comes after launch.
 
 Most of my work is for small Egyptian businesses — shops, gyms, furniture showrooms, fashion labels — where one person has to carry the brand, the Arabic and English copy, the build and the hosting.
 
